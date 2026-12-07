@@ -102,8 +102,14 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚧 Em breve</h3>
-      <p>Novos projetos a caminho.</p>
+      <h3>🧩 EvolAut</h3>
+      <p>App para crianças autistas lerem e escreverem (Android, iOS e PWA): jogo com 50 fases, traçado de letras, sílabas e voz gravada pela família, sem erros punitivos e com modo claro e escuro.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+      </p>
     </td>
   </tr>
 </table>
